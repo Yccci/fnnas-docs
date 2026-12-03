@@ -15,18 +15,18 @@
 - [准备工作](quick-started/prerequisites.md)
 - [创建应用](quick-started/create-application.md)
 - [测试应用](quick-started/test-application.md)
+- [应用签名](quick-started/app-signing.md)
 - [上架应用](quick-started/publish-application.md)
 
 ### 开发指南
 
 - [应用框架](core-concepts/framework.md)
+- [统一网关](core-concepts/gateway-registration.md)
+- [应用入口](core-concepts/app-entry.md)
 - [Manifest](core-concepts/manifest.md)
 - [环境变量](core-concepts/environment-variables.md)
 - [应用权限](core-concepts/privilege.md)
 - [应用资源](core-concepts/resource.md)
-- [应用入口](core-concepts/app-entry.md)
-- [index.cgi](core-concepts/index-cgi.md)
-- [统一网关](core-concepts/gateway-registration.md)
 - [用户向导](core-concepts/wizard.md)
 - [应用依赖](core-concepts/dependency.md)
 - [中间件服务](core-concepts/middleware.md)
@@ -67,3 +67,11 @@
 - [开发指南](category/开发指南.md)
 - [应用案例](category/应用案例.md)
 - [开发工具](category/开发工具.md)
+
+### ai-guide
+
+- [AI 辅助开发](ai-guide.md)
+
+### faq
+
+- [常见问题](faq.md)
